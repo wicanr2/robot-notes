@@ -7,6 +7,7 @@
 - **第一次接觸機器人**　從[一台送餐機器人怎麼運作](#robot-basics)讀起，再看[系統架構](docs/00-overview/system-architecture.md)。
 - **想看開發板實驗**　看 [ARX X5 機械手臂夾取方塊](docs/50-physical-ai/arx-x5-pick.md)，或跟著 [TB3 閉迴路實驗](docs/50-physical-ai/digital-shadow-firmware-isaac-tb3.md)接起韌體與模擬器。
 - **正在解工程問題**　[依工作找文章](#reading-paths)，從韌體、導航、車隊或手臂控制切入。
+- **追蹤智慧派工研究**　看[倉儲 AMR 智慧派工週報](docs/weekly-reports/amr-dispatch/README.md)，比較新方法的實驗數據與驗證價值。
 - **想瀏覽全部文章**　開啟[文件索引](#subject-index)，選擇主題。
 
 <a id="reading-paths"></a>
@@ -169,6 +170,10 @@
 <a id="topic-40-fleet"></a>
 
 ### 40-fleet 多機調度
+
+**研究週報**
+
+- [倉儲 AMR 智慧派工週報](docs/weekly-reports/amr-dispatch/README.md)：任務分配、波次出庫排序、動態待命與時間窗預測；附原始研究、指標比較及驗證建議。
 
 **路網與交管(先讀這兩篇)**
 - [路網模型與交通管制](docs/40-fleet/roadnet-and-traffic-control.md):三條技術路線的第一性原理比較:空間怎麼表示、衝突怎麼定義、卡死怎麼解;前導線公式推導、柵格化的理由、環形鎖偵測

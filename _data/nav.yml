@@ -163,6 +163,10 @@ sections:
       - url: "/docs/40-fleet/"
         title: "調度總覽"
         depth: 0
+      - url: "/docs/weekly-reports/amr-dispatch/"
+        title: "倉儲 AMR 智慧派工週報"
+        depth: 0
+        group: "研究週報"
       - url: "/docs/40-fleet/roadnet-and-traffic-control.html"
         title: "路網模型與交通管制"
         depth: 0
